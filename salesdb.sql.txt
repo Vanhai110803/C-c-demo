@@ -1,0 +1,9 @@
+CREATE DATABASE salesdb CHARACTER SET utf8mb4;
+USE salesdb;
+
+CREATE TABLE product (
+  id INT PRIMARY KEY,
+  name VARCHAR(255),
+  price DOUBLE,
+  quantity INT
+);
